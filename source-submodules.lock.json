@@ -1,0 +1,12 @@
+[
+  {
+    "parent": "crm",
+    "parent_commit": "5c94d58af7a769bcb05fcb5ca72899ecd76592f9",
+    "path": "frappe-ui",
+    "commit": "e0c7d6f3a1d9a115f1f28fca0f128e006af88817",
+    "url": "https://github.com/frappe/frappe-ui",
+    "license": "MIT",
+    "license_file": "license.md",
+    "license_sha256": "9a588e5ac898c236fe8b76507401f0c98736d31a6e8b2a7125975406c4c8e16d"
+  }
+]

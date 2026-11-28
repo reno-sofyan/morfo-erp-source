@@ -1,0 +1,10 @@
+[project]
+license = {text = "AGPL-3.0-or-later"}
+name = "morfo_core"
+version = "0.1.0"
+description = "Integrasi tipis Morfo ERP"
+requires-python = ">=3.14"
+dependencies = []
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"

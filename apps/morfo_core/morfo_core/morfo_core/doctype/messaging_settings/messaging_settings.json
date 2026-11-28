@@ -1,0 +1,43 @@
+{
+  "doctype": "DocType",
+  "name": "Messaging Settings",
+  "module": "Morfo Core",
+  "issingle": 1,
+  "editable_grid": 0,
+  "field_order": [
+    "enabled",
+    "service_url",
+    "tenant_id",
+    "service_token"
+  ],
+  "fields": [
+    {
+      "fieldname": "enabled",
+      "fieldtype": "Check",
+      "label": "Aktif",
+      "default": "0"
+    },
+    {
+      "fieldname": "service_url",
+      "fieldtype": "Data",
+      "label": "URL layanan"
+    },
+    {
+      "fieldname": "tenant_id",
+      "fieldtype": "Data",
+      "label": "ID tenant"
+    },
+    {
+      "fieldname": "service_token",
+      "fieldtype": "Password",
+      "label": "Token layanan"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1
+    }
+  ]
+}

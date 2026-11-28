@@ -1,0 +1,13 @@
+{# SPDX-License-Identifier: AGPL-3.0-or-later #}
+{% extends "templates/web.html" %}
+{% block page_content %}
+<h1>Open Source Notices</h1>
+<p>{{ statement | e }}</p><p>{{ identity | e }}</p><p>{{ non_affiliation | e }}</p>
+<h2>Komponen terpasang</h2>
+<table class="table"><thead><tr><th>Komponen</th><th>Versi</th><th>Commit</th><th>Lisensi</th><th>Hak cipta dan source</th></tr></thead><tbody>
+{% for c in components %}<tr><td>{{ c.app | e }}</td><td>{{ c.version | e }}</td><td>{{ c.commit | e }}</td><td>{% if c.license_page %}<a href="{{ c.license_page | e }}">{{ c.license | e }}</a>{% else %}{{ c.license | e }}{% endif %}</td><td>{{ c.copyright | e }} {% if c.repo %}<a href="{{ c.repo | e }}{% if c.commit %}/tree/{{ c.commit | e }}{% endif %}">Source</a>{% endif %}</td></tr>{% endfor %}
+</tbody></table>
+<h2>Penawaran source code</h2><p>Source code yang sesuai tersedia melalui <a href="{{ source_repo_url | e }}">repositori source</a> atau melalui <a href="mailto:{{ source_offer_email | e }}">{{ source_offer_email | e }}</a>, termasuk untuk pemenuhan AGPL Pasal 13 dan GPL Pasal 6.</p>
+{% for heading, packages in [("Python", python_packages), ("JavaScript", js_packages)] %}<details><summary>Paket pihak ketiga: {{ heading | e }} ({{ packages | length }})</summary><table class="table"><thead><tr><th>Paket</th><th>Versi</th><th>Lisensi</th></tr></thead><tbody>{% for p in packages %}<tr><td>{{ p.package | e }}</td><td>{{ p.version | e }}</td><td>{{ p.license | e }} {% for id in p.links %}<a href="/open-source/licenses/{{ id | e }}">{{ id | e }}</a> {% endfor %}</td></tr>{% endfor %}</tbody></table></details>{% endfor %}
+<h2>Teks lisensi</h2><ul>{% for id in license_ids %}<li><a href="/open-source/licenses/{{ id | e }}">{{ id | e }}</a></li>{% endfor %}</ul>
+{% endblock %}

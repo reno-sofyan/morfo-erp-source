@@ -1,0 +1,3 @@
+component,path,blob_sha1,reason
+erpnext,banking/.env.production,e6f44cb7ce04c0ca4231357e48a194ed1f1ee659,konfigurasi build Vite (base path router); tanpa rahasia; bagian dari Corresponding Source
+crm,.github/helper/site_config.json,fadf17c8a504b8405edae8650a29216951649a32,konfigurasi site test CI upstream dengan nilai dummy; dipakai skrip test upstream

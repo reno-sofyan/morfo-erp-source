@@ -1,0 +1,7 @@
+Verbatim license texts, taken from the "text/" folder of SPDX license-list-data v3.29.0
+(https://github.com/spdx/license-list-data, tag v3.29.0, fetched 2026-11-27).
+
+Each file is the standard text of the license named by its SPDX identifier, as published by the license's
+author. They are included so that the Open Source Notices page can show the full terms of the licenses used by
+Morfo CRM's components. The license-list-data repository itself carries no license file (checked 2026-11-27);
+these texts are redistributed only verbatim, as the licenses intend.

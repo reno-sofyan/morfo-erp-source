@@ -1,0 +1,15 @@
+{
+  "name": "Morfo ERP",
+  "short_name": "Morfo ERP",
+  "description": "Morfo ERP, dikembangkan oleh Morfo Biner, bagian dari Morfo Corp",
+  "start_url": "/crm",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0A2463",
+  "lang": "id",
+  "scope": "/assets/crm/frontend/",
+  "icons": [
+    {"src": "/assets/morfo_branding/images/favicon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/morfo_branding/images/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

@@ -1,0 +1,6 @@
+{# SPDX-License-Identifier: AGPL-3.0-or-later #}
+{% extends "templates/web.html" %}
+{% block page_content %}
+<h1>{{ title | e }}</h1>
+<pre style="white-space: pre-wrap">{{ license_text | e }}</pre>
+{% endblock %}

@@ -1,0 +1,42 @@
+path,line,rule,line_sha256,reason
+upstream/erpnext/erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.json,13,generic-api-key,e3332a89eb0c69686b498a25ef7d06ad978aa70dba573ae13c773e767caaef64,nama field DocType dalam array field_order; bukan nilai
+upstream/erpnext/erpnext/support/doctype/support_settings/support_settings.json,20,generic-api-key,d8510cb8a1584bdb82c0e3710479a8818033143e44a051dfea930201ff90d12e,nama field DocType dalam array field_order; bukan nilai
+upstream/erpnext/erpnext/tests/utils.py,461,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/erpnext/erpnext/tests/utils.py,472,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/erpnext/erpnext/tests/utils.py,478,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/erpnext/erpnext/tests/utils.py,485,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/erpnext/erpnext/tests/utils.py,492,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/erpnext/erpnext/tests/utils.py,499,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/erpnext/erpnext/tests/utils.py,506,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/erpnext/erpnext/tests/utils.py,514,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/erpnext/erpnext/tests/utils.py,525,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/flow/harness/src/flow_harness/server/tenants.py,93,generic-api-key,6e4bf5659662badeedc75fbc9f17a88dccfebb52f833f2fab10a2a7a07c31a67,meneruskan variabel token ke fungsi; tidak ada nilai literal
+upstream/frappe/frappe/core/doctype/role_profile/test_role_profile.py,33,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/role_profile/test_role_profile.py,87,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/role_profile/test_role_profile.py,101,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/role_profile/test_role_profile.py,122,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/system_settings/system_settings.json,68,generic-api-key,4c0670d25cd7fb6a4b7444860c996b84d59bae792742298b644ba8205ceea193,nama field DocType dalam array field_order; bukan nilai
+upstream/frappe/frappe/core/doctype/user/test_records.json,7,generic-api-key,64fd4c8ca8e9ed7956b559e2cbf461e9865566ec0e3fbcea5d0b733119ca0c79,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_records.json,25,generic-api-key,d290ab30c9809662a6df4741ef3fe04083b93e1672ca21b3c1b35d36ba6c3c5a,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_records.json,31,generic-api-key,64fd4c8ca8e9ed7956b559e2cbf461e9865566ec0e3fbcea5d0b733119ca0c79,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_records.json,38,generic-api-key,64fd4c8ca8e9ed7956b559e2cbf461e9865566ec0e3fbcea5d0b733119ca0c79,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_records.json,45,generic-api-key,64fd4c8ca8e9ed7956b559e2cbf461e9865566ec0e3fbcea5d0b733119ca0c79,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_records.json,52,generic-api-key,64fd4c8ca8e9ed7956b559e2cbf461e9865566ec0e3fbcea5d0b733119ca0c79,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_records.json,59,generic-api-key,64fd4c8ca8e9ed7956b559e2cbf461e9865566ec0e3fbcea5d0b733119ca0c79,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_records.json,67,generic-api-key,64fd4c8ca8e9ed7956b559e2cbf461e9865566ec0e3fbcea5d0b733119ca0c79,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_records.json,86,generic-api-key,154def9533f6e43e395ff21a40db27e66a75dc25b780f86759f9f836addbfbbf,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_user.py,363,generic-api-key,c44ad2ab946b51be4c02c906f641eb7b8c503db0a3e45eeacbb931173b1fbf03,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_user.py,452,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_user.py,479,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_user.py,490,generic-api-key,6b70bcb0aba63dfc292d142f28a5e86090cbc36326ca6a168195abce9eef04c0,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/core/doctype/user/test_user.py,572,generic-api-key,a11907420d6cec9d4191110a352e0bd9a1c528bf53b69f9451c8713e070f9e76,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/desk/doctype/sidebar/test_sidebar.py,332,generic-api-key,166f441c2d560ab61c345c65e0ff6be0e0e692bc539f405fc54c537a2e8f9b41,key item sidebar buatan dalam test; bukan kredensial
+upstream/frappe/frappe/desk/doctype/sidebar/test_sidebar.py,349,generic-api-key,9cbbbb030ddda405aa3af62cd42e7688ad9e41cff16d4a921a537a2dcfea2999,key item sidebar buatan dalam test; bukan kredensial
+upstream/frappe/frappe/email/doctype/email_account/email_account.json,27,generic-api-key,06945c4a1067eb8665f6fd627d88df4558bb259d5fcb0f069c94fb1438456470,nama field DocType dalam array field_order; bukan nilai
+upstream/frappe/frappe/integrations/doctype/connected_app/test_connected_app.py,67,generic-api-key,805841c9c80b3c04ea62f6dc583e27bbf25aabb0a49e4af74a567399e73786f9,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/integrations/doctype/google_settings/google_settings.json,13,generic-api-key,74278ff25b649d31a1c44f2e45fa1d9ada734f56ce833d0bedd5cdac55581a3a,nama field DocType dalam array field_order; bukan nilai
+upstream/frappe/frappe/public/js/billing.bundle.js,140,generic-api-key,b1d4db1293145dcf9950bda02880c2796213821531e20fb4c78ac51a8424b6d9,token website widget chat publik milik layanan upstream di kode browser; bukan kredensial Morfo
+upstream/frappe/frappe/tests/test_oauth20.py,349,generic-api-key,722fe237b8c26fe973f1581342d4e0a7eb46de5b81521430772d5c59823231ef,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/tests/test_password.py,55,generic-api-key,a11907420d6cec9d4191110a352e0bd9a1c528bf53b69f9451c8713e070f9e76,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/frappe/tests/test_password.py,56,generic-api-key,944d7bb0c85aa7fff3d075f0cb7e8df55ecb4f321171a4d42225d506dafcf564,sandi dummy bersama di suite test upstream; bukan kredensial
+upstream/frappe/ui/src/components/SetupFlow/tests/PasswordStep.test.ts,53,generic-api-key,a2d6e6685810aacd9f23891cb15fba9d97e03ed43847b57a288ec014008f8ae3,sandi dummy bersama di suite test upstream; bukan kredensial

@@ -1,0 +1,6 @@
+{# SPDX-License-Identifier: AGPL-3.0-or-later #}
+{%- set morfo = morfo_brand() -%}
+<p>{{ _("You have been invited to join {0}").format(morfo.name) }}</p>
+<p>
+	<a class="btn btn-primary" href="{{ invite_link }}">{{ _("Accept Invitation") }}</a>
+</p>
